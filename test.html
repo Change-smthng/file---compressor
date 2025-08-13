@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Compression Test</title>
+</head>
+<body>
+    <h1>Testing Improved Compression</h1>
+    <div id="output"></div>
+    
+    <script src="script.js"></script>
+    <script>
+        try {
+            console.log("Testing compression algorithm...");
+            
+            // Test the Codec class
+            const codec = new Codec();
+            
+            // Test with simple text
+            const testText = "Hello World! This is a test of the improved compression algorithm.";
+            console.log("Original text:", testText);
+            console.log("Original length:", testText.length);
+            
+            // Test encoding
+            const [encoded, message] = codec.encode(testText);
+            console.log("Encoded:", encoded);
+            console.log("Encoded length:", encoded.length);
+            console.log("Message:", message);
+            
+            // Test decoding
+            const [decoded, decodeMessage] = codec.decode(encoded);
+            console.log("Decoded:", decoded);
+            console.log("Decode message:", decodeMessage);
+            
+            // Check if decoding matches original
+            if (decoded === testText) {
+                console.log("✅ SUCCESS: Compression and decompression working correctly!");
+                document.getElementById('output').innerHTML = "✅ SUCCESS: Compression working correctly!";
+            } else {
+                console.log("❌ ERROR: Decoded text doesn't match original!");
+                console.log("Original:", testText);
+                console.log("Decoded:", decoded);
+                document.getElementById('output').innerHTML = "❌ ERROR: Decoded text doesn't match original!";
+            }
+            
+        } catch (error) {
+            console.error("❌ ERROR:", error);
+            document.getElementById('output').innerHTML = "❌ ERROR: " + error.message;
+        }
+    </script>
+</body>
+</html>

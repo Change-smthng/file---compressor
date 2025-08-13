@@ -1,0 +1,261 @@
+<!-- Author : Samir Paul -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+  	<meta http-equiv="x-ua-compatible" content="ie=edge" >
+  	<meta name="viewport" content="width=device-width, initial-scale=1.0" >
+
+	<!-- Primary Meta Tags -->
+	<title>Text File Compressor - Huffman Coding</title>
+	<link rel="shortcut icon" href="assets/favicon.ico">
+	<meta name="title" content="Text File Compressor - Huffman Coding">
+	<meta name="description" content="An online .txt file compressor, de-compressor tool which uses Huffman Coding for Lossless data compression.">
+	<meta name="keywords" content="encoding,encoder,huffman, huffman-coding, lossless, huffman-compression-algorithm, txt, lossless-compression-algorithm, file-compression, huffman-encoder, huffman-decoder, huffman-encoding, txt-encode, txt-decode, lossless-compression, lossless-data-compression, filecompressor, online-file-compressor, txt-compressor, online file compression, file compressor, txt compression, GZIP, Brotli, WebP, png, txt compressor, txt encoding, online txt compressor, txt decompressor, txt compressor github, gitpages, website, txt compressor website, Huffman code, compression algorithm, lossless data, file files fileformat filetype compress online compression, Online file compressor, online file compression, compress videos, compress PDF, compress files online, Merge PDF, split PDF, combine PDF, extract PDF, compress PDF, convert PDF, Word to PDF, Excel to PDF, Powerpoint to PDF, PDF to JPG, JPG to PDF, compress pdf size, reduce pdf size, compress pdf file, pdf compressor online, reduce size pdf, reduce pdf size, reduce dpi PDF, reduce PDF dpi, compress txt file, txt file compressor, compress text file, text file compressor, compress text file online, compress txt, compress notepad file, compress text file size online, reduce text file size online, compress txt file online, txt file size reducer, compress a text file, compress text file size, how to compress txt file, text file size reducer, text file compression, compress .txt file, compress text files, text compresser, online text file compressor, file compressor, text compressor, file reducer, reduce text file size, online text compressor, txt file, file compresser, text compressor online, file minimizer, is huffman coding lossy or lossless, file shrinker, filecompressor, online file compressor, huffman coding python implementation, huffman coding python, txt compress, lossless compression python, text file size online, how to compress text file, lossless compression examples, huffmans algorithm, huffman compression python, example of lossless compression, de compressor, compressor io, reduce txt file size, huffman image compression python, huffman compression ratio, huffman tree python, huffman decoding python, python huffman coding, text compression example, compressing text files, huffman coding jpeg, file txt, huffman compression algorithm, compressed text file, archive compressor, txt file online, file:txt, lz78 python, what is txt file">
+	<meta name="robots" content="index, follow">
+	<meta name="google-site-verification" content="fVqw6aziPBBMvC50fkQ3A6y38AhIfhUhfDyIzqqdGTs" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<meta name="language" content="English">
+	<meta name="author" content="Samir Paul">
+	
+	<!-- Open Graph / Facebook -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://txt-compressor.vercel.app/">
+	<meta property="og:title" content="Text File Compressor - Huffman Coding">
+	<meta property="og:description" content="An online .txt file compressor, de-compressor tool which uses Huffman Coding for Lossless data compression.">
+	<meta property="og:image" content="assets/txt-logo.png">
+
+	<!-- Twitter -->
+	<meta property="twitter:card" content="summary_large_image">
+	<meta property="twitter:url" content="https://txt-compressor.vercel.app/">
+	<meta property="twitter:title" content="Text File Compressor - Huffman Coding">
+	<meta property="twitter:description" content="An online .txt file compressor, de-compressor tool which uses Huffman Coding for Lossless data compression.">
+	<meta property="twitter:image" content="assets/txt-logo.png">
+	<link rel="canonical" href="https://txt-compressor.vercel.app/"/>
+	
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+	
+	<link rel='stylesheet' type='text/css' href='styles.css'>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet">
+	<script src='script.js' type="text/javascript"></script>
+	
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-CP4QE6ZEV0"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-CP4QE6ZEV0');
+	</script>
+	
+</head>
+
+<body>
+	<!-- Navigation -->
+	<nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+			<a class="navbar-brand" href="index.html">
+				<div class="brand-container">
+					<img src="assets/txt-logo.png" width="32" height="32" class="brand-logo" alt="txt-logo" loading="lazy">
+					<div class="brand-text">
+						<h1 class="brand-title">Text Compressor</h1>
+						<p class="brand-subtitle">Huffman Coding Compression</p>
+					</div>
+				</div>
+			</a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0"></ul>
+                <ul class="nav navbar-nav navbar-right">
+					<a class="nav-link info-link" href="info.html" target="_blank">
+						<span class="info-icon">💡</span>
+						Learn About Huffman Coding
+					</a>
+				</ul>
+            </div>
+        </div>
+    </nav>
+
+	<!-- Main Content -->
+	<main class="main-container">
+		<div class="container">
+			<!-- Hero Section -->
+			<div class="hero-section">
+				<div class="hero-content">
+					<h2 class="hero-title">Compress & Decompress Text Files</h2>
+					<p class="hero-description">Upload your .txt file and compress it using Huffman coding algorithm for lossless data compression</p>
+				</div>
+			</div>
+
+			<!-- Steps Container -->
+			<div class="steps-container">
+				<!-- Step 1: Upload -->
+				<div class="step-card" id="step1">
+					<div class="step-header">
+						<div class="step-number">1</div>
+						<h3 class="step-title">Upload Your File</h3>
+						<p class="step-description">Select a .txt file to compress or decompress</p>
+					</div>
+					<div class="step-content">
+						<div class="upload-area">
+							<img src="assets/upload.gif" alt="Upload" class="step-icon" loading="lazy">
+							<form method="post" enctype="multipart/form-data" class="upload-form" id="fileform">
+								<div class="file-input-wrapper">
+									<input class="file-input" type="file" id="uploadfile" accept=".txt" class="input">
+									<label for="uploadfile" class="file-input-label">
+										<span class="file-input-text">Choose .txt file</span>
+										<span class="file-input-icon">📁</span>
+									</label>
+								</div>
+								<button class="upload-btn" type="button" id="submitbtn" class="input">
+									<span class="btn-icon">⤒</span>
+									<span class="btn-text">Upload File</span>
+								</button>
+							</form>
+						</div>
+					</div>
+				</div>
+
+				<!-- Step 2: Action Selection -->
+				<div class="step-card" id="step2">
+					<div class="step-header">
+						<div class="step-number">2</div>
+						<h3 class="step-title">Choose Action</h3>
+						<p class="step-description">Select whether to compress or decompress your file</p>
+					</div>
+					<div class="step-content">
+						<div class="action-area">
+							<img src="assets/action.gif" alt="Action" class="step-icon" loading="lazy">
+							<div class="action-buttons">
+								<button type="button" id="encode" class="action-btn compress-btn">
+									<span class="btn-icon">⭳</span>
+									<span class="btn-text">Compress</span>
+									<span class="btn-description">Reduce file size</span>
+								</button>
+								<div class="action-divider">
+									<span>or</span>
+								</div>
+								<button type="button" id="decode" class="action-btn decompress-btn">
+									<span class="btn-icon">⭳</span>
+									<span class="btn-text">Decompress</span>
+									<span class="btn-description">Restore original file</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Step 2.5: Compression Settings (only shown when compress is selected) -->
+				<div class="step-card" id="step2-5" style="display: none;">
+					<div class="step-header">
+						<div class="step-number">2.5</div>
+						<h3 class="step-title">Compression Settings</h3>
+						<p class="step-description">Adjust compression level for optimal results</p>
+					</div>
+					<div class="step-content">
+						<div class="compression-settings">
+							<div class="setting-group">
+								<label for="compressionLevel" class="setting-label">
+									<span class="setting-title">Compression Level</span>
+									<span class="setting-value" id="compressionValue">Balanced (5)</span>
+								</label>
+								<div class="slider-container">
+									<input type="range" id="compressionLevel" class="compression-slider" 
+										   min="1" max="9" value="5" step="1">
+									<div class="slider-labels">
+										<span>Fast</span>
+										<span>Balanced</span>
+										<span>Maximum</span>
+									</div>
+								</div>
+								<div class="setting-description">
+									<span id="compressionDescription">Balanced compression for good speed and file size reduction</span>
+								</div>
+							</div>
+							
+							<div class="setting-group">
+								<label class="setting-label">
+									<span class="setting-title">RLE Threshold</span>
+									<span class="setting-value" id="rleThresholdValue">3 characters</span>
+								</label>
+								<div class="slider-container">
+									<input type="range" id="rleThreshold" class="compression-slider" 
+										   min="2" max="5" value="3" step="1">
+									<div class="slider-labels">
+										<span>2 chars</span>
+										<span>3 chars</span>
+										<span>5 chars</span>
+									</div>
+								</div>
+								<div class="setting-description">
+									<span>Minimum repeated characters to trigger Run-Length Encoding</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Step 3: Results -->
+				<div class="step-card" id="step3">
+					<div class="step-header">
+						<div class="step-number">3</div>
+						<h3 class="step-title">Download Result</h3>
+						<p class="step-description">Your processed file will be automatically downloaded</p>
+					</div>
+					<div class="step-content">
+						<div class="result-area">
+							<img src="assets/emoji.gif" alt="Success" class="step-icon" loading="lazy">
+							<div class="result-actions">
+								<button class="reload-btn" type="button" onclick="location.reload()">
+									<span class="btn-icon">🔄</span>
+									<span class="btn-text">Start Over</span>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<!-- Notification Container -->
+	<div class="notification-container" id="notificationContainer"></div>
+
+	<!-- Loading Overlay -->
+	<div class="loading-overlay" id="loadingOverlay">
+		<div class="loading-container">
+			<div class="loading-spinner"></div>
+			<div class="loading-title" id="loadingTitle">Compressing File...</div>
+			<div class="loading-subtitle" id="loadingSubtitle">Please wait while we process your file</div>
+			<div class="loading-progress">
+				<div class="loading-progress-bar" id="loadingProgressBar"></div>
+			</div>
+			<div class="loading-steps" id="loadingSteps">
+				<div class="loading-step" id="step1">
+					<div class="loading-step-icon">1</div>
+					<span>Analyzing file structure</span>
+				</div>
+				<div class="loading-step" id="step2">
+					<div class="loading-step-icon">2</div>
+					<span>Applying compression algorithm</span>
+				</div>
+				<div class="loading-step" id="step3">
+					<div class="loading-step-icon">3</div>
+					<span>Generating compressed file</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Footer -->
+	<footer class="footer">
+		<div class="container">
+			<p class="footer-text">Built with ❤️ using Huffman Coding Algorithm</p>
+		</div>
+	</footer>
+	
+</body>
+
+</html>

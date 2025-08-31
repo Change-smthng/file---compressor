@@ -32,8 +32,8 @@ A modern, web-based text file compression and decompression tool that uses **Huf
 ## 🌐 **Live Demo**
 
 **Try it now!** Visit our live demo:
-- **Primary**: [txt-compressor.vercel.app](https://txt-compressor.vercel.app/)
-- **Alternative**: [txt-compressor.netlify.app](https://txt-compressor.netlify.app/)
+- **Primary**: [txt-compressor.netlify.app](https://compressme.netlify.app/)
+
 
 ---
 
@@ -224,33 +224,7 @@ This project serves as an excellent learning resource for:
 
 ---
 
-## 🚀 **Deployment**
 
-### **GitHub Pages**
-```bash
-# Push to main branch
-git push origin main
-
-# Enable GitHub Pages in repository settings
-# Site will be available at: username.github.io/repository-name
-```
-
-### **Vercel**
-```bash
-# Install Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-```
-
-### **Netlify**
-```bash
-# Drag and drop the project folder
-# Or connect your GitHub repository
-```
-
----
 
 ## 🤝 **Contributing**
 

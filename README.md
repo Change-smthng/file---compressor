@@ -47,34 +47,7 @@ A modern, web-based text file compression and decompression tool that uses **Huf
 | **Bootstrap** | UI Framework | 5.0 |
 | **Huffman Coding** | Compression Algorithm | - |
 
----
 
-## 🚀 **Quick Start**
-
-### **Local Development**
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/txt-compressor.git
-   cd txt-compressor
-   ```
-
-2. **Start the server**
-   ```bash
-   # Using Python
-   python -m http.server 8000
-   
-   # Using Node.js
-   npx http-server -p 8000
-   
-   # Using PHP
-   php -S localhost:8000
-   ```
-
-3. **Open in browser**
-   ```
-   http://localhost:8000
-   ```
 
 ### **Usage Instructions**
 
